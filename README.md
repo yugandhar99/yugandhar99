@@ -90,13 +90,28 @@ The image below is an **authentic six-panel Grafana screenshot** from the local 
 
 <sub>These independent projects are controlled engineering labs, not production-hardened services. Their repositories disclose scan findings, operational limitations and which outcomes are simulated or validated against real local software.</sub>
 
-## Credentials
+## Credentials & technology focus
 
-**AWS Certified Solutions Architect – Associate** · Amazon Web Services
+**Earned certification**
 
-**M.S., Management Information Systems** · Lamar University, 2025
+<p align="center">
+  <img src="assets/badges/aws-certified.svg" width="430" alt="Custom portfolio badge for AWS Certified Solutions Architect – Associate, earned credential" />
+</p>
 
-**B.E., Electronics & Communication Engineering** · Siddharth Institute of Engineering & Technology, 2022
+**Cloud, Kubernetes & AI engineering**
+
+<p align="center">
+  <img src="assets/badges/aws-cloud.svg" width="215" alt="AWS Infrastructure technology badge" />
+  <img src="assets/badges/azure.svg" width="215" alt="Microsoft Azure technology badge" />
+  <img src="assets/badges/gcp.svg" width="215" alt="Google Cloud technology badge" />
+  <img src="assets/badges/kubernetes.svg" width="215" alt="Kubernetes technology badge" />
+  <img src="assets/badges/ai-llm.svg" width="215" alt="AI and LLM Systems engineering focus badge" />
+  <img src="assets/badges/aiops-mlops.svg" width="215" alt="AIOps and MLOps learning and lab focus badge" />
+</p>
+
+<sub>Original portfolio artwork, not issuer-issued certification badges. AWS Solutions Architect – Associate is the earned credential shown here. The other badges indicate technologies and areas of engineering interest, not additional certifications.</sub>
+
+**Education:** M.S., Management Information Systems — Lamar University (2025) · B.E., Electronics & Communication Engineering — Siddharth Institute of Engineering & Technology (2022)
 
 ## Connect
 
