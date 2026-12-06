@@ -90,8 +90,7 @@ The image below is an **authentic six-panel Grafana screenshot** from the local 
 
 ## Credentials
 
-**AWS Certified Solutions Architect – Associate** &nbsp;·&nbsp; **Google Cloud Associate Cloud Engineer**
-**Master of Science — Management Information Systems**
+**AWS Certified Solutions Architect – Associate** &nbsp;·&nbsp; 
 
 ## Connect
 
