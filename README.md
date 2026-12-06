@@ -3,9 +3,7 @@
   <img src="assets/mission-control-hero.png" width="100%" alt="Yugandhar Ethamukkala — Cloud, DevOps, Platform and Site Reliability Engineer. Original cinematic illustration of a connected Cloud and AI infrastructure mission control." />
 </p>
 
-<h1 align="center">Yugandhar Ethamukkala</h1>
-<p align="center"><strong>Cloud & DevOps Engineer · Platform Engineering · Site Reliability</strong></p>
-<p align="center">Houston, Texas &nbsp;·&nbsp; AWS &nbsp;·&nbsp; Microsoft Azure &nbsp;·&nbsp; Google Cloud</p>
+<p align="center"><strong>Production cloud engineering · Measurable reliability · AI infrastructure labs</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yugandhar-devops"><strong>LinkedIn</strong></a> &nbsp;◆&nbsp;
@@ -23,6 +21,7 @@
 <p align="center"><em>Build with intent. Operate with evidence. Recover by design.</em></p>
 
 <p align="center">
+  <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
   <a href="#explore-the-universe">Explore projects</a> &nbsp;·&nbsp;
   <a href="#my-engineering-world">My expertise</a> &nbsp;·&nbsp;
   <a href="#real-proof">Engineering evidence</a> &nbsp;·&nbsp;
@@ -32,13 +31,27 @@
 
 ---
 
-## Welcome to my engineering world
+## Professional experience
 
-**A deployment isn't the finish line. It's the beginning of the reliability story.**
+<sub>Production engineering experience from my résumé — separate from the independent portfolio labs below.</sub>
 
-I'm a **Cloud, DevOps and Platform Engineer with 5+ years of experience** building automated infrastructure, Kubernetes delivery workflows and observable systems across enterprise environments. My work centers on **AWS, Terraform, CI/CD, GitOps, containers and operational reliability**, with **Azure and Google Cloud** experience.
-
-I'm especially interested in where cloud operations meet intelligent systems: **GPU-aware orchestration, LLM integration, AI/ML pipelines, AIOps, and MLOps engineering**. My portfolio is a series of hands-on experiments and working labs exploring those ideas, with clear distinctions between **real infrastructure execution and CPU-based simulation**.
+<table>
+  <tr>
+    <td width="25%" valign="top"><strong>Aug 2024 – Present</strong><br><sub>Molina Healthcare</sub></td>
+    <td><strong>Cloud Engineer</strong><br>
+    Standardized Terraform-managed AWS infrastructure across <strong>10+ healthcare services</strong>. GitHub Actions, Argo CD and Helm reduced manual deployment effort by <strong>60%</strong>. Kubernetes recovery practices improved production recovery by <strong>40%</strong>; monitoring covered <strong>8 services</strong>.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Feb 2022 – Nov 2023</strong><br><sub>Cognizant</sub></td>
+    <td><strong>Programming Analyst</strong> <sub>(progressed from intern and trainee)</sub><br>
+    Automated Jenkins and Azure DevOps delivery with Ansible, reducing manual release effort by <strong>50%</strong>. Supported <strong>6 application environments</strong> and added SonarQube and Trivy security checks.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Dec 2020 – Jan 2022</strong><br><sub>Augur Talentcare Pvt Ltd</sub></td>
+    <td><strong>Platform Support Engineer</strong><br>
+    Assessed <strong>30+ migration-readiness items</strong>, prepared <strong>20+ Linux servers</strong>, and automated Python/Bash checks to reduce recurring infrastructure support effort by <strong>35%</strong>.</td>
+  </tr>
+</table>
 
 ## My engineering world
 
@@ -77,24 +90,17 @@ The image below is an **authentic six-panel Grafana screenshot** from the local 
 
 <sub>These independent projects are controlled engineering labs, not production-hardened services. Their repositories disclose scan findings, operational limitations and which outcomes are simulated or validated against real local software.</sub>
 
-## What drives my engineering
-
-| 01 — Architect for change | 02 — Automate with safeguards | 03 — Make reliability measurable |
-| :--- | :--- | :--- |
-| Cloud foundations, scalability and explicit trust boundaries. | Terraform, deployment pipelines, GitOps and least privilege. | Traces, dashboards, SLOs, failure drills and recovery evidence. |
-
-**Cloud:** AWS · Microsoft Azure · Google Cloud
-**Platform:** Kubernetes · Docker · Terraform · Helm · Argo CD · GitHub Actions · Jenkins
-**Observability & security:** Prometheus · Grafana · Datadog · OpenTelemetry · Amazon CloudWatch · IAM/RBAC · Trivy
-**AI & ML interests:** LLM systems · Inference orchestration · GPU scheduling simulations · Amazon Bedrock integrations · AIOps · MLOps workflows · Predictive analytics
-
 ## Credentials
 
-**AWS Certified Solutions Architect – Associate** &nbsp;·&nbsp; 
+**AWS Certified Solutions Architect – Associate** · Amazon Web Services
+
+**M.S., Management Information Systems** · Lamar University, 2025
+
+**B.E., Electronics & Communication Engineering** · Siddharth Institute of Engineering & Technology, 2022
 
 ## Connect
 
-I enjoy solving hard infrastructure problems—especially where **Cloud, DevOps, SRE, AI and ML** intersect. If you are exploring Platform Engineering, cloud reliability or AI infrastructure, you can find the underlying code and evidence here.
+Interested in discussing a platform challenge, reliability problem, or an AI infrastructure experiment? Explore the implementations above or connect through my professional links.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yugandhar-devops"><strong>LinkedIn</strong></a> &nbsp;|&nbsp;
