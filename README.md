@@ -1,126 +1,106 @@
+<!-- Cloud & AI Mission Control · GitHub profile README -->
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cloud-reliability-static.png">
-    <img src="assets/cloud-reliability.gif" alt="Illustrated engineering lifecycle: Design, Automate, Deploy, Observe, Recover. Conceptual animation, not a recording of a production deployment." width="100%">
-  </picture>
+  <img src="assets/mission-control-hero.png" width="100%" alt="Yugandhar Ethamukkala — Cloud, DevOps, Platform and Site Reliability Engineer. Original cinematic illustration of a connected Cloud and AI infrastructure mission control." />
 </p>
 
 <h1 align="center">Yugandhar Ethamukkala</h1>
 <p align="center"><strong>Cloud & DevOps Engineer · Platform Engineering · Site Reliability</strong></p>
-<p align="center">I build cloud platforms that are easier to deploy, safer to operate, and simpler to recover.</p>
+<p align="center">Houston, Texas &nbsp;·&nbsp; AWS &nbsp;·&nbsp; Microsoft Azure &nbsp;·&nbsp; Google Cloud</p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/yugandhar-devops">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://yugandhar-portfolio-psi.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/yugandhar99?tab=repositories">All repositories</a>
+  <a href="https://www.linkedin.com/in/yugandhar-devops"><strong>LinkedIn</strong></a> &nbsp;◆&nbsp;
+  <a href="https://yugandhar-portfolio-psi.vercel.app/"><strong>Portfolio</strong></a> &nbsp;◆&nbsp;
+  <a href="https://github.com/yugandhar99?tab=repositories"><strong>Repositories</strong></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/mission-signal-static.png" />
+    <img src="assets/mission-signal.gif" width="100%" alt="Original looping conceptual flow of engineering phases: Architect, Automate, Deploy, Observe, Recover. This animation illustrates the engineering lifecycle and is not live system telemetry." />
+  </picture>
+</p>
+
+<p align="center"><em>Build with intent. Operate with evidence. Recover by design.</em></p>
+
+<p align="center">
+  <a href="#explore-the-universe">Explore projects</a> &nbsp;·&nbsp;
+  <a href="#my-engineering-world">My expertise</a> &nbsp;·&nbsp;
+  <a href="#real-proof">Engineering evidence</a> &nbsp;·&nbsp;
+  <a href="#credentials">Credentials</a> &nbsp;·&nbsp;
+  <a href="#connect">Connect</a>
 </p>
 
 ---
 
-## The engineering story
+## Welcome to my engineering world
 
-A deployment is only the beginning. Production systems also need clear ownership, repeatable infrastructure, safe changes, measurable reliability, and a path to recovery when something fails.
+**A deployment isn't the finish line. It's the beginning of the reliability story.**
 
-I'm a **Cloud, DevOps, and Platform Engineer with 5+ years of experience**, working across cloud infrastructure, delivery automation, Kubernetes, and operational reliability in healthcare and enterprise environments. My hands-on focus is **AWS, Terraform, Kubernetes, CI/CD, GitOps, and observability**, with Azure and Google Cloud experience.
+I'm a **Cloud, DevOps and Platform Engineer with 5+ years of experience** building automated infrastructure, Kubernetes delivery workflows and observable systems across enterprise environments. My work centers on **AWS, Terraform, CI/CD, GitOps, containers and operational reliability**, with **Azure and Google Cloud** experience.
 
-My portfolio explores the problems that interest me most: **self-service infrastructure, safe Kubernetes operations, resilient AI services, and evidence-driven engineering**.
+I'm especially interested in where cloud operations meet intelligent systems: **GPU-aware orchestration, LLM integration, AI/ML pipelines, AIOps, and MLOps engineering**. My portfolio is a series of hands-on experiments and working labs exploring those ideas, with clear distinctions between **real infrastructure execution and CPU-based simulation**.
 
-> **Design for failure. Automate the repeatable. Measure what matters.**
+## My engineering world
 
-## What I work on
+<p align="center"><img src="assets/capability-map.png" width="100%" alt="Three areas of engineering focus: multi-cloud infrastructure on AWS, Azure and Google Cloud; platform and reliability with Kubernetes, GitOps and observability; AI and ML engineering interests including LLM integration, AIOps and MLOps." /></p>
 
-| Engineering area | Focus and tools |
-| --- | --- |
-| **Cloud foundations** | AWS, Microsoft Azure, Google Cloud, VPC, IAM, EKS, AKS, GKE |
-| **Platform delivery** | Terraform, Ansible, Docker, Kubernetes, Helm, Argo CD, GitOps |
-| **CI/CD and security** | GitHub Actions, Jenkins, Azure DevOps, Trivy, RBAC, least-privilege access |
-| **Reliability and observability** | Prometheus, Grafana, Amazon CloudWatch, Datadog, OpenTelemetry, incident response, SLIs and SLOs |
-| **Automation and AI infrastructure** | Python, Bash, FastAPI, job queues, failure recovery, simulated GPU scheduling, inference reliability |
+## Explore the universe
 
-## Selected engineering projects
+**Seven projects. Seven distinct engineering problems.** Each card opens the real repository: implementation, architecture, demos, test evidence and limitations.
 
-Each project has its own specialization. Click through for the architecture, reproduction steps, test evidence, and documented limits.
+<table>
+<tr><td width="50%"><a href="https://github.com/yugandhar99/platformforge-idp"><img src="assets/platformforge.png" width="100%" alt="PlatformForge: Self-service infrastructure and GitOps." /></a></td><td width="50%"><a href="https://github.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration"><img src="assets/gpu-llm.png" width="100%" alt="GPU-Aware LLM: Admission, queuing and GPU simulation." /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/yugandhar99/Intelligent-K8s-Reliability-Platform"><img src="assets/k8s-reliability.png" width="100%" alt="Kubernetes Reliability: Safety-checked maintenance and recovery." /></a></td><td width="50%"><a href="https://github.com/yugandhar99/GPU-FleetPilot"><img src="assets/gpu-fleetpilot.png" width="100%" alt="GPU FleetPilot: VRAM, batching and capacity tradeoffs." /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/yugandhar99/AI-Gateway-Reliability-Platform"><img src="assets/ai-gateway.png" width="100%" alt="AI Gateway Reliability: Durable jobs, failover and fencing." /></a></td><td width="50%"><a href="https://github.com/yugandhar99/AWS-AIOps-Intelligent-Observability-Anomaly-Detection-Framework"><img src="assets/aws-aiops.png" width="100%" alt="AWS AIOps: Anomalies, signals and incident insight." /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/yugandhar99/Customer-360-Real-Time-Streaming-Lakehouse-Predictive-Analytics-Platform"><img src="assets/customer360.png" width="100%" alt="Customer 360: Streaming lakehouse and churn analytics." /></a></td><td width="50%"><a href="https://github.com/yugandhar99?tab=repositories"><img src="assets/all-projects.png" width="100%" alt="Explore Everything: Repositories, design docs and evidence." /></a></td></tr>
+</table>
 
-### 01 / PlatformForge — Self-Service Developer Platform
+<sub>**Scope:** Images above are illustrative project cards, not execution screenshots. GPU FleetPilot and GPU-Aware LLM use modeled accelerator capacity on CPUs. AI Gateway uses deterministic model-provider simulations. These projects also contain separately documented tests against genuine local Kubernetes and monitoring systems.</sub>
 
-**The challenge:** Infrastructure requests become difficult to audit when approvals, ownership, and cluster changes are disconnected.
+## Real proof
 
-**What I built:** A service catalog and approval workflow, an operator-controlled Kubernetes lifecycle, scoped identities, and GitOps-style quota reconciliation. The implementation keeps cluster credentials separate from the public-facing API.
+**A visual portfolio needs evidence behind the visuals.** These figures are taken from the respective projects' recorded validation, not invented performance claims.
 
-**Core engineering:** Terraform · Kubernetes · GitOps · FastAPI · RBAC · Approval Controls
+<p align="center"><img src="assets/proof-strip.png" width="100%" alt="Recorded evidence: 35 Python tests in GPU-Aware LLM, seven passing GitHub CI checks on its final documentation pull request, and 83 Python tests in AI Gateway Reliability." /></p>
 
-[Explore PlatformForge](https://github.com/yugandhar99/platformforge-idp) · [Architecture](https://github.com/yugandhar99/platformforge-idp/blob/main/ARCHITECTURE.md) · [Verification evidence](https://github.com/yugandhar99/platformforge-idp/blob/main/README.md#verification-evidence)
+[GPU-Aware LLM verification](https://github.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration/blob/main/README.md#verification) · [Seven successful PR checks](https://github.com/yugandhar99/gpu-llm-orchestrator/pull/5/checks) · [AI Gateway release validation](https://github.com/yugandhar99/AI-Gateway-Reliability-Platform/blob/master/README.md#release-validation)
 
-### 02 / GPU-Aware LLM Orchestrator — Scheduling Under Pressure
+### Real observability capture
 
-**The challenge:** An inference service needs admission limits, capacity reservations, deadline handling, and a clear picture of overload.
+The image below is an **authentic six-panel Grafana screenshot** from the local GPU-Aware LLM orchestration lab, captured during controlled demonstration traffic. **GPU capacity and inference output are simulated.**
 
-**What I built:** Best-fit scheduling against **simulated GPU inventory**, bounded job queues, deterministic mock inference, timeout and retry handling, and Prometheus/Grafana monitoring. A dedicated Kind lab validates **real CPU-backed Kubernetes isolation**.
+<p align="center">
+  <a href="https://github.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration/blob/main/docs/images/stage4-grafana.png">
+    <img src="https://raw.githubusercontent.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration/main/docs/images/stage4-grafana.png" width="100%" alt="Genuine six-panel Grafana screenshot recording queue pressure, HTTP metrics, mock inference job outcomes and simulated GPU capacity from a local engineering lab" />
+  </a>
+</p>
 
-**Recorded evidence:** 35 Python tests, a real local six-panel Grafana dashboard, and documented Kubernetes isolation checks. GPU capacity and inference output are simulated.
+<sub>These independent projects are controlled engineering labs, not production-hardened services. Their repositories disclose scan findings, operational limitations and which outcomes are simulated or validated against real local software.</sub>
 
-**Core engineering:** FastAPI · Capacity Planning · Kubernetes Isolation · Queue Backpressure · Observability
+## What drives my engineering
 
-[Explore the project](https://github.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration) · [Project evidence and limitations](https://github.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration/blob/main/README.md#verification)
+| 01 — Architect for change | 02 — Automate with safeguards | 03 — Make reliability measurable |
+| :--- | :--- | :--- |
+| Cloud foundations, scalability and explicit trust boundaries. | Terraform, deployment pipelines, GitOps and least privilege. | Traces, dashboards, SLOs, failure drills and recovery evidence. |
 
-### 03 / Intelligent Kubernetes Reliability — Safe Maintenance and Recovery
+**Cloud:** AWS · Microsoft Azure · Google Cloud
+**Platform:** Kubernetes · Docker · Terraform · Helm · Argo CD · GitHub Actions · Jenkins
+**Observability & security:** Prometheus · Grafana · Datadog · OpenTelemetry · Amazon CloudWatch · IAM/RBAC · Trivy
+**AI & ML interests:** LLM systems · Inference orchestration · GPU scheduling simulations · Amazon Bedrock integrations · AIOps · MLOps workflows · Predictive analytics
 
-**The challenge:** A node drain can disrupt workloads when safety checks or worker ownership fail.
+## Credentials
 
-**What I built:** Maintenance dry runs, disruption-aware planning, an auditable job lifecycle, fenced recovery, incident correlation, and a guarded local Kind adapter.
+**AWS Certified Solutions Architect – Associate** &nbsp;·&nbsp; **Google Cloud Associate Cloud Engineer**
+**Master of Science — Management Information Systems**
 
-**Core engineering:** Kubernetes · Pod Disruption Budgets · OpenTelemetry · Incident Correlation · Recovery
+## Connect
 
-[Explore Kubernetes Reliability](https://github.com/yugandhar99/Intelligent-K8s-Reliability-Platform)
+I enjoy solving hard infrastructure problems—especially where **Cloud, DevOps, SRE, AI and ML** intersect. If you are exploring Platform Engineering, cloud reliability or AI infrastructure, you can find the underlying code and evidence here.
 
-### 04 / GPU FleetPilot — Resource Efficiency and Fairness
+<p align="center">
+  <a href="https://www.linkedin.com/in/yugandhar-devops"><strong>LinkedIn</strong></a> &nbsp;|&nbsp;
+  <a href="https://yugandhar-portfolio-psi.vercel.app/"><strong>Portfolio website</strong></a> &nbsp;|&nbsp;
+  <a href="https://github.com/yugandhar99?tab=repositories"><strong>All projects</strong></a>
+</p>
 
-**The challenge:** Shared inference capacity forces tradeoffs among latency, memory use, fairness, and cost.
-
-**What I built:** A **CPU-based GPU fleet simulator** modeling VRAM placement, KV-cache reuse, continuous batching, model residency, recoverable leases, and illustrative FinOps. A local Kind lab exercises CPU Jobs with virtual accelerator slots.
-
-**Core engineering:** VRAM Modeling · KV Cache · Continuous Batching · Tenant Fairness · GPU FinOps
-
-[Explore GPU FleetPilot](https://github.com/yugandhar99/GPU-FleetPilot) · [Observability evidence](https://github.com/yugandhar99/GPU-FleetPilot/blob/main/docs/OBSERVABILITY.md)
-
-### 05 / AI Gateway Reliability — Durable Work Through Failures
-
-**The challenge:** Multi-provider requests need predictable behavior when providers time out, workers restart, or clients retry.
-
-**What I built:** Tenant-aware admission, a persistent SQLite queue, priority aging, leases and heartbeats, circuit breakers, idempotency, failover, and recovery checks using **deterministic provider simulators**.
-
-**Verified evidence:** The project's recorded release checks include 83 Python tests and 30 container smoke checks.
-
-**Core engineering:** Durable Queues · SQLite · Circuit Breakers · Tenant Isolation · Failover
-
-[Explore AI Gateway Reliability](https://github.com/yugandhar99/AI-Gateway-Reliability-Platform) · [Validation](https://github.com/yugandhar99/AI-Gateway-Reliability-Platform/blob/master/docs/validation.md)
-
-### More projects
-
-- **[AWS Intelligent Observability & AIOps](https://github.com/yugandhar99/AWS-AIOps-Intelligent-Observability-Anomaly-Detection-Framework)** — CloudWatch, Lambda-based anomaly scoring, Amazon Bedrock integration, and incident alerting.
-- **[Customer 360 Analytics Lakehouse](https://github.com/yugandhar99/Customer-360-Real-Time-Streaming-Lakehouse-Predictive-Analytics-Platform)** — Event streaming, S3, Glue, Athena, churn prediction, and customer segmentation.
-
-## Engineering evidence, not just diagrams
-
-My projects include runnable local demos, architectures, CI results, failure scenarios, observability captures, and security limitations. I distinguish **simulated services** from real Kubernetes execution and measured local operations.
-
-<a href="https://github.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration/blob/main/docs/images/stage4-grafana.png">
-  <img src="https://raw.githubusercontent.com/yugandhar99/GPU-Aware-Infrastructure-LLM-Inference-Orchestration/main/docs/images/stage4-grafana.png" alt="Real six-panel Grafana dashboard from the local GPU-aware LLM orchestration lab; GPU inventory and inference remain simulated." width="100%">
-</a>
-
-<sub>Original screenshot from the GPU-Aware LLM Orchestrator local observability lab. The metrics are from controlled demonstration traffic, not physical GPU model serving.</sub>
-
-## Certifications and education
-
-- **AWS Certified Solutions Architect – Associate** — Amazon Web Services
-- **Associate Cloud Engineer** — Google Cloud
-- **Master of Science, Management Information Systems**
-
-## Let's connect
-
-I'm interested in **Cloud Engineering, DevOps, Platform Engineering, Site Reliability, and AI Infrastructure**—especially work that makes complex systems more dependable and easier to operate.
-
-[LinkedIn](https://www.linkedin.com/in/yugandhar-devops) · [Portfolio website](https://yugandhar-portfolio-psi.vercel.app/) · [GitHub projects](https://github.com/yugandhar99?tab=repositories)
-
----
-
-<p align="center"><sub>Built to be reviewed: architecture, code, reproducible evidence, and honest limitations.</sub></p>
+<p align="center"><sub>Designed to be explored. Built to be tested. Documented with evidence.</sub></p>
