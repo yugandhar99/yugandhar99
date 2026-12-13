@@ -1,5 +1,5 @@
 <!-- Cloud & AI Mission Control · GitHub profile README -->
-<p align="center">
+<p align="center"> 
   <img src="assets/mission-control-hero.png" width="100%" alt="Yugandhar Ethamukkala — Cloud, DevOps, Platform and Site Reliability Engineer. Original cinematic illustration of a connected Cloud and AI infrastructure mission control." />
 </p>
 
